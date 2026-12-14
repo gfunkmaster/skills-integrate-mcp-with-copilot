@@ -2,7 +2,7 @@
 
 *Auto-updated weekly via GitHub Actions*
 
-**Last Updated:** 2026-12-07 09:09 UTC
+**Last Updated:** 2026-12-14 09:10 UTC
 
 ---
 
@@ -47,10 +47,10 @@ Agentic Chain is the **fastest, lightest, most focused** GitHub issue analysis t
 <!-- STARS_SECTION_START -->
 | Project | Stars | Trend |
 |---------|-------|-------|
-| [CrewAI](https://github.com/crewAIInc/crewAI) | 61,594 | 📈 Growing |
-| [Haystack](https://github.com/deepset-ai/haystack) | 27,177 | 📈 Growing |
-| [Probot](https://github.com/probot/probot) | 9,651 | 📈 Growing |
-| [MS Agent Framework](https://github.com/microsoft/agent-framework) | 198 | 🚀 New |
+| [CrewAI](https://github.com/crewAIInc/crewAI) | 61,859 | 📈 Growing |
+| [Haystack](https://github.com/deepset-ai/haystack) | 27,226 | 📈 Growing |
+| [Probot](https://github.com/probot/probot) | 9,654 | 📈 Growing |
+| [MS Agent Framework](https://github.com/microsoft/agent-framework) | 336 | 🚀 New |
 | [Agentic Chain](https://github.com/skills/integrate-mcp-with-copilot) | Growing | 🚀 New |
 <!-- STARS_SECTION_END -->
 
